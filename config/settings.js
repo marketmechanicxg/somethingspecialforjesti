@@ -50,10 +50,6 @@ const GALLERY_PHOTOS = [
   { file: "img2.jpeg", caption: "you're literally the reason my heart feels this full, no cap." },
   { file: "img3.jpeg", caption: "every single sec with you is hands down my fave." },
   { file: "img4.jpeg", caption: "some people search their whole life for happiness, i just found it in you, fr." },
-  { file: "img5.jpeg", caption: "you turned my whole ordinary life into something this beautiful, idk how." },
-  { file: "img6.jpeg", caption: "my heart genuinely feels safest whenever it's with you." },
-  { file: "img7.jpeg", caption: "if i could relive literally any moment, i'd pick us every single time." },
-  { file: "img8.jpeg", caption: "still my favorite person, like, always and forever." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
